@@ -2,7 +2,7 @@
 name = "dsh-exec-extension"
 version = "0.1.3"
 edition = "2021"
-license = "MIT"
+license-file = "LICENSE"
 description = "In-process overlay of dsh agentDefaultModel.currentSelection() (CLI is commander in js/)"
 repository = "https://github.com/LvDAO/dsh-exec-extension"
 publish = false
